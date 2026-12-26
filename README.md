@@ -28,7 +28,7 @@ Seong-eun Lee, Ph.D.
 - 유아 수학 · 과학 영재 수업 자료 개발: [유아 수학](https://github.com/shinsaimdang/class-materials/tree/main/early-math) · [태양계](https://github.com/shinsaimdang/class-materials/tree/main/solar-system)
 
 **블록체인 · AI 교양교육 연구**
-- [「AI 시대, 미래세대를 위한 교양교육 설계: 사고기능 중심 블록체인 수업 모델」](https://www.kagedu.or.kr/html/?pmode=BBBS0015800004&smode=view&seq=661), 한국교양교육학회 2025 추계전국학술대회 포스터 발표 (2025.11.28, 포스텍)
+- [「AI 시대, 미래세대를 위한 교양교육 설계: 사고기능 중심 블록체인 수업 모델」](https://www.kagedu.or.kr/html/?pmode=BBBS0015800004&smode=view&seq=661), 한국교양교육학회 2025 추계전국학술대회 포스터 발표 (2025.11.28, 포스텍, 자료집 473쪽)
 
 **과학교육 연구**
 - 관심 분야: 좋은 과학 수업, 예비교사 교육, 물리 개념 변화
