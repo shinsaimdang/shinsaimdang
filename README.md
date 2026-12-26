@@ -15,7 +15,7 @@ Seong-eun Lee, Ph.D.
 
 **영재교육 연구 · 개발**
 - 한국교육개발원 수탁연구 보고서 [「영재학교 교육과정 현황 분석 및 개선 방안 연구: 수학, 과학을 중심으로」](https://www.kedi.re.kr/khome/main/research/selectPubForm.do?plNum0=16343) 공동연구원 (CRR 2025-30, 2025)
-- 영재 융합 프로그램 [「베크렐섬의 비밀」](https://ged.kedi.re.kr/archives/archivesList.do?cate=2&searchCondition=01&searchKeyword=%EB%B2%A0%ED%81%AC%EB%A0%90) 개발 · 적용 (2015~현재), 교육부 주최 2015 우수 영재교육 교수학습자료 경진대회 입상
+- 영재 융합 프로그램 [「베크렐섬의 비밀」](https://ged.kedi.re.kr/archives/archivesList.do?cate=2&searchCondition=01&searchKeyword=%EB%B2%A0%ED%81%AC%EB%A0%90) 개발 · 적용 (2015~현재), 교육부 주최 2015 우수 영재교육 교수학습자료 경진대회 입선
 - 경기도 영재교육연구회 연구위원 (2015)
 
 **영재교육 지도 · 심사**
