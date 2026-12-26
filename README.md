@@ -11,10 +11,11 @@ Seong-eun Lee, Ph.D.
 - 서강대학교 강사 (과학 교직과목, 2022~)
 - 서울대학교 평생교육원 강사 (과학 · AI, 2024~)
 - 블록체인 연구소 「신사임당과 이이」 대표
+- 유아 · 초 · 중 · 고 수학 · 과학 영재 수업 및 자료 개발
 
 **영재교육 연구 · 개발**
 - 한국교육개발원 수탁연구 보고서 [「영재학교 교육과정 현황 분석 및 개선 방안 연구: 수학, 과학을 중심으로」](https://www.kedi.re.kr/khome/main/research/selectPubForm.do?plNum0=16343) 공동연구원 (CRR 2025-30, 2025)
-- 영재 융합 프로그램 [「베크렐 섬의 비밀」](https://ged.kedi.re.kr/archives/archivesList.do?cate=2&searchCondition=01&searchKeyword=%EB%B2%A0%ED%81%AC%EB%A0%90) 개발 · 적용 (2015~현재), 교육부 주최 2015 우수 영재교육 교수학습자료 경진대회 입상
+- 영재 융합 프로그램 [「베크렐섬의 비밀」](https://ged.kedi.re.kr/archives/archivesList.do?cate=2&searchCondition=01&searchKeyword=%EB%B2%A0%ED%81%AC%EB%A0%90) 개발 · 적용 (2015~현재), 교육부 주최 2015 우수 영재교육 교수학습자료 경진대회 입상
 - 경기도 영재교육연구회 연구위원 (2015)
 
 **영재교육 지도 · 심사**
@@ -24,14 +25,15 @@ Seong-eun Lee, Ph.D.
 - 광명교육지원청 영재교육원 중학교 과학 (2017~2020)
 - 경기도과학교육원 영재교육원 중학교 과학 · 융합 (2016, 2020), 대상자 선발 심사위원 (2017)
 - 국제물리올림피아드 교육 · 운영관리 (2003~2004)
+- 유아 수학 · 과학 영재 수업 자료 개발: [유아 수학](https://github.com/shinsaimdang/class-materials/tree/main/early-math) · [태양계](https://github.com/shinsaimdang/class-materials/tree/main/solar-system)
 
 **블록체인 · AI 교양교육 연구**
 - 「AI 시대, 미래세대를 위한 교양교육 설계: 사고기능 중심 블록체인 수업 모델」, 한국교양교육학회 2025 추계전국학술대회 포스터 발표 (2025.11.28, 포스텍)
 
 **과학교육 연구**
 - 관심 분야: 좋은 과학 수업, 예비교사 교육, 물리 개념 변화
-- 박사논문: 「'좋은' 과학 수업에 관한 예비교사의 인식과 실천의 관계」 (2020)
-- 공저 논문: 한국과학교육학회지 (2018), 서울대 교육연구 학술지 (2021)
+- 박사논문: [「'좋은' 과학 수업에 관한 예비물리교사의 인식과 실천의 관계」](https://s-space.snu.ac.kr/handle/10371/167559) (2020)
+- 공저 논문: [한국과학교육학회지 (2018)](https://koreascience.or.kr/article/JAKO201828566322560.page), [서울대 교육연구 학술지 (2021)](https://s-space.snu.ac.kr/handle/10371/190437)
 - [서울대 물리교육지식 연구실 프로필](https://physed.snu.ac.kr/?p=4362)
 
 **주요 경력**
