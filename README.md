@@ -47,6 +47,17 @@ Seong-eun Lee, Ph.D.
 - 👉 [수업 자료실 바로 가기](https://github.com/shinsaimdang/class-materials)
 - 최근: [전시물이 탐구가 된다 — 과학관 Sci-POP 활용 사례 발표](https://shinsaimdang.github.io/scipop/)
 
+## 📰 영재학교 · 과학고 소식
+
+영재학교와 과학고의 새 뉴스, 논문, 보고서를 모아 두어요.
+- 👉 [소식 전체 보기](https://github.com/shinsaimdang/shinsaimdang/tree/main/news)
+
+<!-- NEWS:START 최근 소식 3건 -->
+- 12.26 [인천과학예술영재학교 학생, 고등학교 과학탐구올림픽 전국대회 최우수상](https://gyeongnam.thesegye.com/news/view/1065580294740806)
+- 12.26 [충남 과기원 부설 영재학교, 교육가족에게 묻는다](https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003270407)
+- 12.25 [영재학교 졸업생 79.8% 이공계 전공 선택 (KEDI Brief 소개)](https://www.hangyo.com/mobile/article.html?no=106880)
+<!-- NEWS:END -->
+
 ## 이런 일을 해요
 
 1. 생성형 AI · AI 리터러시 교육
