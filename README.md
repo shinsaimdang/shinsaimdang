@@ -53,9 +53,9 @@ Seong-eun Lee, Ph.D.
 - 👉 [소식 전체 보기](https://github.com/shinsaimdang/shinsaimdang/tree/main/news)
 
 <!-- NEWS:START 최근 소식 3건 -->
+- 12.27 [심사 마친 전북, KAIST 영재학교 선정 기대…새 과학고는 전라고 터로 이전 구상](https://edujb.com/news/articleView.html?idxno=10346)
 - 12.26 [인천과학예술영재학교 학생, 고등학교 과학탐구올림픽 전국대회 최우수상](https://gyeongnam.thesegye.com/news/view/1065580294740806)
 - 12.26 [충남 과기원 부설 영재학교, 교육가족에게 묻는다](https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003270407)
-- 12.25 [영재학교 졸업생 79.8% 이공계 전공 선택 (KEDI Brief 소개)](https://www.hangyo.com/mobile/article.html?no=106880)
 <!-- NEWS:END -->
 
 ## 이런 일을 해요
