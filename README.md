@@ -71,7 +71,7 @@ Seong-eun Lee, Ph.D.
 - [21세기 신사임당의 과학 서재](https://www.youtube.com/@21세기신사임당)
 - [삐삐의 과학서재](https://www.youtube.com/@삐삐과학서재)
 - [과학이지멍](https://www.youtube.com/@과학이지멍)
-- [멍랩 (MungLab)](https://www.youtube.com/@MungLab멍랩)
+- [신사임당의 영재 탐구실](https://www.youtube.com/@신사임당의영재탐구실)
 - [신사임당의 양자서재](https://www.youtube.com/@신사임당의양자서재)
 
 **⛓️ AI · 블록체인**
