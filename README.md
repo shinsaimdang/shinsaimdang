@@ -69,9 +69,9 @@ Seong-eun Lee, Ph.D.
 - 👉 [소식 전체 보기](https://github.com/shinsaimdang/shinsaimdang/tree/main/news)
 
 <!-- NEWS:START 최근 소식 3건 -->
+- 12.30 [공주 과학고, 영재학교로…내포 영재고 신설은?](https://www.naeponews.co.kr/news/articleView.html?idxno=78039)
+- 12.30 [충남과학고, 한국과학기술원(KAIST) 부설 과학영재학교로 도약한다](https://www.ccmessage.kr/news/articleView.html?idxno=129012)
 - 12.29 [과학기술원 부설 과학영재학교 지정·전환 대상 4개 학교 최종 선정](https://www.krcom.co.kr/news/articleView.html?idxno=308893)
-- 12.29 [경남 첫 영재학교 설립 본격화… 경남과학고 정부 공모 선정](https://www.busan.com/view/busan/view.php?code=2026122814463227007)
-- 12.29 [경북 첫 과학영재학교 탄생한다…경산과학고, DGIST 부설 전환](https://www.dkilbo.com/news/articleView.html?idxno=566128)
 <!-- NEWS:END -->
 
 ## 이런 일을 해요
